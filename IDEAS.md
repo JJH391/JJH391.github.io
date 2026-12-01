@@ -6,6 +6,7 @@
 
 ## 안 쓴 것
 
+- AI 활용 공모전 대상(1등) 수상 — 서울시장상. 친구들에게 공격받으며 고친 FORTRESS로 제2회 인공지능 활용 우수사례 공모전 본선 발표(11-28)를 거쳐 받은 결과. 시상식은 12-05 예정이라 아직 안 일어난 일 (상세: `notes/소재/fortress-grand-prize.md`)
 - HTML 슬라이드를 고칠 수 있는 PPTX로 옮기기 — `getBoundingClientRect()`로 잰 위치를 EMU(1px=6350)로 바꿔 python-pptx로 다시 만든 것. 바꾼 링크 색이 실제 적용됐는지는 확인 안 됨, 사실로 쓰지 말 것 (상세: `notes/소재/html-slides-to-editable-pptx-emu.md`)
 - 줄마다 다른 글상자로 넣었더니 파워포인트에서 글꼴 폭 차이로 글자가 겹친 것 — 같은 카드 안 글을 한 글상자로 합쳐 95개에서 45개로 (상세: `notes/소재/pptx-separate-textboxes-overlap-font-width.md`)
 - 구글 슬라이드에서 열었다 저장한 PPTX가 파워포인트에서 다시 깨지는 것 — 고정 줄 간격이 배수로 바뀌고 표 크기가 망가짐 (상세: `notes/소재/google-slides-roundtrip-breaks-pptx.md`)
