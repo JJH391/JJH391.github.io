@@ -6,7 +6,7 @@
 
 ## 안 쓴 것
 
-- 구글 슬라이드에서 열었다 저장한 PPTX가 파워포인트에서 다시 깨지는 것 — 고정 줄 간격이 배수로 바뀌고 표 크기가 망가짐 (상세: `notes/소재/google-slides-roundtrip-breaks-pptx.md`)
+(여기에 한 줄씩...)
 
 ## 쓴 것
 
@@ -48,6 +48,7 @@
 - 2026-12-02 — 제2회 AI 활용 공모전 본선 발표(11-28)에서 FORTRESS로 대상(1등)·서울시장상 수상 → `posts/2026-12-02-fortress-contest-grand-prize-result.md`
 - 2026-12-04 — HTML 슬라이드를 수정 가능한 PPTX로 옮기기, getBoundingClientRect() 위치를 EMU(1px=6350)로 바꿔 python-pptx로 다시 만든 것 → `posts/2026-12-04-html-slides-to-editable-pptx-emu.md`
 - 2026-12-06 — 줄마다 다른 글상자로 넣었더니 파워포인트에서 글꼴 폭 차이로 글자가 겹친 것, 같은 카드 안 글을 한 글상자로 합쳐 95개에서 45개로 → `posts/2026-12-06-pptx-textbox-merge-font-width-overlap.md`
+- 2026-12-07 — 구글 슬라이드에서 열었다 저장한 PPTX가 파워포인트에서 다시 깨지는 것, 고정 줄 간격이 배수로 바뀌고 표 크기가 망가짐 → `posts/2026-12-07-google-slides-roundtrip-breaks-pptx.md`
 
 ## 글이 되는 것 / 안 되는 것
 
