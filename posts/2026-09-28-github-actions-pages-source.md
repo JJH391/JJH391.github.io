@@ -1,19 +1,10 @@
 ---
 title: GitHub Actions로 Pages 배포할 때 Source 설정을 꼭 바꿔야 하는 이유
-date: 2026-09-28
+date: 2026-12-10
 description: GitHub Actions 워크플로로 Pages를 배포할 때, 저장소 Settings의 Pages Source를 "GitHub Actions"로 바꾸지 않으면 워크플로가 성공해도 사이트에 반영되지 않는 이유를 정리합니다.
 tags: [GitHub, GitHub Pages, GitHub Actions, 정적사이트]
-draft: true
+draft: false
 ---
-
-<!--
-올리기 전에 본인이 채워야 할 것 (체크하고 지우세요):
-- [ ] 실제로 이 문제를 겪은 상황을 서두에 추가 (언제, 어떤 워크플로를 돌리다가 발견했는지)
-- [ ] 워크플로가 성공 표시(초록 체크)였는데 사이트는 안 바뀌어서 헷갈렸던 부분을 본인 경험대로 서술
-- [ ] Source 설정을 바꾸고 나서 실제로 해결됐는지, 해결 과정에서 추가로 겪은 문제가 있었는지
-- [ ] 결론/느낀점 문단 작성 (현재는 비워둠)
-- [ ] 아래 정보가 본인이 쓴 저장소 상황과 맞는지 확인 (workflow 파일 이름, actions 버전 등은 실제 값으로 교체)
--->
 
 GitHub Pages는 사이트를 배포하는 방식을 두 가지 중에서 고를 수 있습니다. 저장소의 **Settings → Pages → Build and deployment → Source**에서 설정합니다.
 
@@ -45,7 +36,3 @@ GitHub 공식 문서([Configuring a publishing source for your GitHub Pages site
 ## 확인 방법
 
 Source를 바꾼 뒤에는 저장소의 **Actions** 탭에서 워크플로 실행 기록을 보면 "deploy" 단계에 배포된 URL이 표시됩니다. Settings → Pages 화면 상단에도 "Your site is live at ..." 형태로 현재 배포된 주소가 뜹니다.
-
-## 결론
-
-<!-- 여기에 본인의 결론/느낀점을 작성하세요 -->
