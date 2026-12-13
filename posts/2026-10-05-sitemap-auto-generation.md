@@ -1,21 +1,10 @@
 ---
 title: sitemap.xml은 어느 순간에 자동으로 만들어지는가 — build.mjs 코드로 확인한 것
-date: 2026-10-05
+date: 2026-12-13
 description: 이 블로그의 build.mjs가 빌드할 때마다 sitemap.xml을 어떻게 만들어내는지, 어떤 URL이 포함되고 어떤 필드는 빠지는지 코드 기준으로 정리합니다.
 tags: [블로그, 빌드, sitemap]
-draft: true
+draft: false
 ---
-
-<!--
-올리기 전에 본인이 채워야 할 것 (체크하고 지우세요):
-- [ ] 이 글을 쓰게 된 계기를 서두에 추가 (sitemap.xml 자동 생성이 궁금해진 구체적인 상황 — 예: 검색엔진 등록 작업을 하다가 sitemap.xml을 실제로 열어봤는지, 아니면 이전 글에서 "sitemap.xml을 빌드할 때 자동으로 만들기"를 소재로 적어뒀다가 지금 와서 코드를 확인한 건지)
-- [ ] 실제로 `node build.mjs`를 돌려서 `docs/sitemap.xml` 파일을 직접 열어봤는지, 그 안의 URL 목록이 본문 설명과 맞는지 확인
-- [ ] Google Search Console이나 네이버 서치어드바이저에 이 sitemap.xml을 실제로 제출했는지, 제출했다면 어떻게 됐는지 (아직 안 했다면 그 사실도)
-- [ ] `lastmod` 값이 실제로 바뀌는 걸 본 적이 있는지 (글에 `updated` 필드를 넣어서 날짜를 바꿔본 적이 있는지)
-- [ ] 결론/느낀점 문단 작성 (현재는 비워둠)
--->
-
-지난 글감 목록에 "sitemap.xml을 빌드할 때 자동으로 만들기"를 적어뒀는데, `build.mjs`를 열어보니 이미 만들어져 있었습니다. 그래서 새로 만드는 대신 지금 코드가 정확히 어떻게 동작하는지를 확인했습니다.
 
 ## 만들어지는 지점
 
@@ -81,7 +70,3 @@ Sitemap: https://jjh391.github.io/sitemap.xml
 - 글의 `lastmod`은 frontmatter의 `updated`가 있으면 그 값, 없으면 `date`를 쓴다
 - `changefreq`, `priority` 필드는 쓰지 않는다
 - `robots.txt`가 `Sitemap:` 줄로 `sitemap.xml` 위치를 가리킨다
-
-## 결론
-
-<!-- 여기에 본인의 결론/느낀점을 작성하세요 -->
