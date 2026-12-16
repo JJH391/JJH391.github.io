@@ -6,7 +6,15 @@
 
 ## 안 쓴 것
 
-(여기에 한 줄씩...)
+- encodeURIComponent는 점(.)을 바꾸지 않는다 → 상세: `notes/소재/encodeuricomponent-keeps-dot-share-code.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
+- 기능 하나 추가했더니 테스트가 실패도 안 하고 멈춤 → 상세: `notes/소재/new-feature-test-hangs-while-loop-countdown.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
+- 맥에서 timeout 명령이 없다고 나옴 → 상세: `notes/소재/mac-timeout-command-not-found.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
+- 테스트는 다 통과했는데 버튼을 누르니 view is not defined → 상세: `notes/소재/view-is-not-defined-test-skips-render.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
+- Canvas에서 캐릭터 색을 바꿨더니 탁해짐 → 상세: `notes/소재/canvas-color-blend-tint-muddy.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
+- Claude 데스크톱 앱을 쓰는데 터미널에서 claude 명령이 안 됨 (※토큰 원문 절대 넣지 말 것) → 상세: `notes/소재/desktop-app-claude-command-not-found-mcp-add.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
+- 에디터 화면에는 내 게임이 안 보이는데 Launch에는 나온다 → 상세: `notes/소재/editor-view-empty-launch-shows-game.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
+- 친구 고스트만 색이 검게 나옴 → 상세: `notes/소재/rival-ghost-sprite-missing-from-prebuilt-list.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
+- [확인 필요] CORS를 열었는데도 https 페이지에서 localhost fetch가 실패 (※원인 미확인 — 원인을 단정하지 말고 "확인 못 했다"로 쓸 것) → 상세: `notes/소재/https-page-fetch-localhost-failed-unconfirmed.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
 
 ## 쓴 것
 
