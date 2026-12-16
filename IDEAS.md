@@ -6,7 +6,6 @@
 
 ## 안 쓴 것
 
-- encodeURIComponent는 점(.)을 바꾸지 않는다 → 상세: `notes/소재/encodeuricomponent-keeps-dot-share-code.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
 - 기능 하나 추가했더니 테스트가 실패도 안 하고 멈춤 → 상세: `notes/소재/new-feature-test-hangs-while-loop-countdown.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
 - 맥에서 timeout 명령이 없다고 나옴 → 상세: `notes/소재/mac-timeout-command-not-found.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
 - 테스트는 다 통과했는데 버튼을 누르니 view is not defined → 상세: `notes/소재/view-is-not-defined-test-skips-render.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
@@ -18,6 +17,7 @@
 
 ## 쓴 것
 
+- 2026-12-16 — encodeURIComponent는 점(.)을 이스케이프하지 않는다 → `posts/2026-12-16-encodeuricomponent-dot-not-escaped.md`
 - 2026-09-28 — GitHub Pages로 0원 블로그 만들기 → `posts/2026-09-28-github-pages-blog.md`
 - 2026-09-28 — 애드센스 연령 요건 알아본 것 → `posts/2026-09-28-adsense-age.md`
 - 2026-09-28 — GitHub Actions로 Pages 배포할 때 Source를 "GitHub Actions"로 바꿔야 하는 것 → `posts/2026-09-28-github-actions-pages-source.md`
