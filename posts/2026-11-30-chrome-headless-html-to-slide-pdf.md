@@ -1,20 +1,10 @@
 ---
 title: HTML 발표자료를 Chrome headless로 슬라이드 크기 PDF로 뽑기
-date: 2026-11-30
+date: 2026-12-25
 description: 1920×1080 HTML 슬라이드를 페이지당 한 장짜리 PDF로 변환하면서, 한글 웹폰트와 링크가 실제로 PDF 안에 들어갔는지 확인한 방법을 정리합니다.
 tags: [HTML, CSS, Chrome, PDF]
-draft: true
+draft: false
 ---
-
-<!--
-올리기 전에 본인이 채워야 할 것 (체크하고 지우세요):
-- [ ] 이 발표자료가 어떤 자리를 위한 것이었는지, 왜 PDF로 따로 뽑아야 했는지 본인 입장에서 구체적으로 작성
-- [ ] 섹션이 11개였다는 것, 한글 웹폰트(Noto Sans KR, Black Han Sans)를 썼다는 것이 지금 상황과 맞는지 확인
-- [ ] 코드 블록(@page, Chrome 실행 명령어, 폰트/링크 확인 스크립트)이 실제로 쓴 것과 지금도 일치하는지 확인
-- [ ] 결론/느낀점 문단 작성 (현재는 비워둠)
--->
-
-HTML로 만든 발표자료(섹션 11개)를 페이지당 한 장씩 담은 PDF로 만들어야 했습니다. 슬라이드 크기는 1920×1080이었고, 한글 웹폰트(Noto Sans KR, Black Han Sans)와 어두운 배경색을 PDF에서도 그대로 유지해야 했습니다.
 
 ## 슬라이드 크기와 배경색 유지: @page와 print-color-adjust
 
@@ -40,7 +30,7 @@ body > section { width:1920px; height:1080px; overflow:hidden; break-after:page 
 
 ## 글꼴이 실제로 PDF에 들어갔는지 확인하기
 
-PDF를 눈으로만 보고는 웹폰트가 임베드된 것인지 시스템 폰트로 대체된 것인지 구분하기 어려웠습니다. PDF 바이너리 안의 `/FontName`을 직접 꺼내서 확인했습니다.
+PDF 바이너리 안의 `/FontName`을 직접 꺼내서 확인했습니다.
 
 ```python
 import re; b = open('deck.pdf','rb').read()
@@ -73,7 +63,3 @@ print(re.findall(rb'/URI\s*\(([^)]*)\)', b))
 - 가변 글꼴은 굵기별로 다른 이름이 나오지 않을 수 있으나, 그것이 곧 굵기 미적용을 의미하지는 않는다
 - `<a href>` 링크는 별도 처리 없이도 PDF의 `/URI` 주석으로 남는다
 - 웹폰트 로딩이 늦을 때는 `--virtual-time-budget`과 `font-display: block`으로 로딩 완료 전 캡처를 피할 수 있다
-
-## 결론
-
-<!-- 여기에 본인의 결론/느낀점을 작성하세요 -->
