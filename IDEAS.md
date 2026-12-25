@@ -6,7 +6,6 @@
 
 ## 안 쓴 것
 
-- [확인 필요] 휴지통에 있는 사진을 터미널에서 열 수 없음 (※원인 미확인 — 단정 금지) → 상세: `notes/소재/trash-heic-sips-error13-unconfirmed.md` (하나원픽CUP 결선 준비 중 나온 글감, 2026-12-21)
 - 테스트는 다 통과했는데 버튼을 누르니 view is not defined → 상세: `notes/소재/view-is-not-defined-test-skips-render.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
 - Canvas에서 캐릭터 색을 바꿨더니 탁해짐 → 상세: `notes/소재/canvas-color-blend-tint-muddy.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
 - Claude 데스크톱 앱을 쓰는데 터미널에서 claude 명령이 안 됨 (※토큰 원문 절대 넣지 말 것) → 상세: `notes/소재/desktop-app-claude-command-not-found-mcp-add.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
@@ -16,6 +15,7 @@
 
 ## 쓴 것
 
+- 2026-12-25 — 휴지통에 있는 HEIC 사진을 sips로 열려니 Error 13, cp로 꺼내려니 Operation not permitted가 난 것 (원인 미확인) → `posts/2026-12-25-trash-heic-sips-error13-cp-operation-not-permitted.md`
 - 2026-12-23 — 맥에서 FAT32 USB로 복사했는데 diff가 모든 파일을 "Only in"으로 보여 줌, 유니코드 정규화(NFC/NFD) 차이 → `posts/2026-12-23-mac-fat32-usb-diff-only-in-nfc-nfd.md`
 - 2026-12-21 — "아끼면 이긴다"로 설계했는데 시뮬레이션에서는 마지막 날 다 잡는 게 이김, 마리당 보너스를 문턱 보너스로 바꾼 것 → `posts/2026-12-21-sim-last-day-grab-wins-threshold-bonus.md`
 - 2026-12-16 — encodeURIComponent는 점(.)을 이스케이프하지 않는다 → `posts/2026-12-16-encodeuricomponent-dot-not-escaped.md`
