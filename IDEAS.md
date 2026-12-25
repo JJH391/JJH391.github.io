@@ -6,6 +6,13 @@
 
 ## 안 쓴 것
 
+- PDF를 읽는 도구가 안 열려서 Swift PDFKit으로 글자를 뽑은 것 → 상세: `notes/소재/pdfkit-swift-extract-text-pdftoppm-missing.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
+- HTML 1920x1080을 헤드리스 Chrome으로 PDF로 만들 때 이미지가 넘친 것 (※Chrome 실행 인자 전체는 기록 없음 — 지어내지 말 것) → 상세: `notes/소재/html-1920-chrome-print-pdf-image-overflow.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
+- 제출하려던 폴더의 설정 파일에 DB 비밀번호가 평문으로 있었던 것 (※비밀번호 값·프로젝트명·실제 경로 쓰지 말 것. 일반 대안은 "일반 관행"으로만, 적용한 척 금지) → 상세: `notes/소재/plaintext-db-password-in-application-yaml.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
+- 브라우저 패널이 `file://` 페이지를 못 열어서 로컬 서버로 띄운 것 → 상세: `notes/소재/browser-panel-file-url-blocked-local-http-server.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
+- 0.5배 스크린샷을 보고 클릭했더니 엉뚱한 곳이 눌린 것 → 상세: `notes/소재/half-scale-screenshot-click-coordinate-frame.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
+- `<details>` 아코디언의 "모두 닫기" 버튼이 폰에서 안 먹었다는 제보 (※원인 미확정 — 단정 금지, "확인 못 했다"로 쓸 것) → 상세: `notes/소재/details-close-all-button-phone-unconfirmed.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
+- 발표 시간을 "글자 수 ÷ 5"로 계산해서 대본 길이를 맞춘 것 (※초당 5글자는 가정값, 실측 아님 — 그대로 밝힐 것) → 상세: `notes/소재/script-length-chars-div-5-estimate.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
 - 테스트는 다 통과했는데 버튼을 누르니 view is not defined → 상세: `notes/소재/view-is-not-defined-test-skips-render.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
 - Canvas에서 캐릭터 색을 바꿨더니 탁해짐 → 상세: `notes/소재/canvas-color-blend-tint-muddy.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
 - Claude 데스크톱 앱을 쓰는데 터미널에서 claude 명령이 안 됨 (※토큰 원문 절대 넣지 말 것) → 상세: `notes/소재/desktop-app-claude-command-not-found-mcp-add.md` (하나원픽CUP 본선작 "고스트 런" 개발 중 나온 글감, 2026-12-16)
