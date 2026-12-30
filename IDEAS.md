@@ -6,7 +6,6 @@
 
 ## 안 쓴 것
 
-- 제출하려던 폴더의 설정 파일에 DB 비밀번호가 평문으로 있었던 것 (※비밀번호 값·프로젝트명·실제 경로 쓰지 말 것. 일반 대안은 "일반 관행"으로만, 적용한 척 금지) → 상세: `notes/소재/plaintext-db-password-in-application-yaml.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
 - 브라우저 패널이 `file://` 페이지를 못 열어서 로컬 서버로 띄운 것 → 상세: `notes/소재/browser-panel-file-url-blocked-local-http-server.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
 - 0.5배 스크린샷을 보고 클릭했더니 엉뚱한 곳이 눌린 것 → 상세: `notes/소재/half-scale-screenshot-click-coordinate-frame.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
 - `<details>` 아코디언의 "모두 닫기" 버튼이 폰에서 안 먹었다는 제보 (※원인 미확정 — 단정 금지, "확인 못 했다"로 쓸 것) → 상세: `notes/소재/details-close-all-button-phone-unconfirmed.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
@@ -20,6 +19,7 @@
 
 ## 쓴 것
 
+- 2026-12-30 — 제출하려던 포트폴리오 폴더의 설정 파일에 DB 비밀번호가 평문으로 있었던 것 → `posts/2026-12-30-plaintext-db-password-portfolio-submission.md`
 - 2026-12-28 — HTML 1920x1080을 헤드리스 Chrome으로 PDF로 만들 때 이미지가 넘친 것 → `posts/2026-12-28-html-chrome-headless-pdf-image-overflow.md`
 - 2026-12-27 — PDF를 읽는 도구가 안 열려서 Swift PDFKit으로 글자를 뽑은 것 → `posts/2026-12-27-pdfkit-swift-extract-text-pdftoppm-missing.md`
 - 2026-12-25 — 휴지통에 있는 HEIC 사진을 sips로 열려니 Error 13, cp로 꺼내려니 Operation not permitted가 난 것 (원인 미확인) → `posts/2026-12-25-trash-heic-sips-error13-cp-operation-not-permitted.md`
