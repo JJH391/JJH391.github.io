@@ -6,7 +6,6 @@
 
 ## 안 쓴 것
 
-- 브라우저 패널이 `file://` 페이지를 못 열어서 로컬 서버로 띄운 것 → 상세: `notes/소재/browser-panel-file-url-blocked-local-http-server.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
 - 0.5배 스크린샷을 보고 클릭했더니 엉뚱한 곳이 눌린 것 → 상세: `notes/소재/half-scale-screenshot-click-coordinate-frame.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
 - `<details>` 아코디언의 "모두 닫기" 버튼이 폰에서 안 먹었다는 제보 (※원인 미확정 — 단정 금지, "확인 못 했다"로 쓸 것) → 상세: `notes/소재/details-close-all-button-phone-unconfirmed.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
 - 발표 시간을 "글자 수 ÷ 5"로 계산해서 대본 길이를 맞춘 것 (※초당 5글자는 가정값, 실측 아님 — 그대로 밝힐 것) → 상세: `notes/소재/script-length-chars-div-5-estimate.md` (학교 포트폴리오 발표 준비 중 나온 글감, 2026-12-25)
@@ -19,6 +18,7 @@
 
 ## 쓴 것
 
+- 2027-01-01 — 브라우저 패널이 `file://` 페이지를 못 열어서 로컬 서버로 띄운 것 → `posts/2027-01-01-browser-panel-file-url-blocked-local-http-server.md`
 - 2026-12-30 — 제출하려던 포트폴리오 폴더의 설정 파일에 DB 비밀번호가 평문으로 있었던 것 → `posts/2026-12-30-plaintext-db-password-portfolio-submission.md`
 - 2026-12-28 — HTML 1920x1080을 헤드리스 Chrome으로 PDF로 만들 때 이미지가 넘친 것 → `posts/2026-12-28-html-chrome-headless-pdf-image-overflow.md`
 - 2026-12-27 — PDF를 읽는 도구가 안 열려서 Swift PDFKit으로 글자를 뽑은 것 → `posts/2026-12-27-pdfkit-swift-extract-text-pdftoppm-missing.md`
